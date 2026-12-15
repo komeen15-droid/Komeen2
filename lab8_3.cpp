@@ -3,14 +3,13 @@ using namespace std;
 
 //ไม่ต้องเติม function main()
 
+//ไม่ต้องเติม function main()
+
 char before(char x) {
     int a = int(x);
     if(a >= 65 && a <= 90){
         if (a == 65) {
             a = 90;
-        }
-        else if (a == 97) {
-            a = 122;
         }
         else {
             a -= 1;
